@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07090e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d13'/%3E%3Cpath d='M32 10l13 14-8 30H27l-8-30z' fill='%23e8bd72'/%3E%3Cpath d='M32 10l3 44h2l8-30z' fill='%23f8dfaa'/%3E%3C/svg%3E">
+  <title>灰烬边关 · Emberwatch TD</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #07090e;
+      --gold: #e8bd72;
+      --paper: #f0e8d8;
+      --muted: #a29a8c;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+      background: var(--ink);
+      color: var(--paper);
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    }
+    #stage {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(ellipse at 50% 44%, rgba(55, 45, 55, .55), transparent 58%),
+        #07090e;
+    }
+    #frame {
+      position: relative;
+      width: min(100vw, calc(100vh * 16 / 9));
+      height: min(100vh, calc(100vw * 9 / 16));
+      background: var(--ink);
+      overflow: hidden;
+      box-shadow: 0 0 80px rgba(0, 0, 0, .55);
+    }
+    #unity-canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      background: var(--ink);
+      outline: none;
+    }
+    #loading {
+      position: absolute;
+      inset: 0;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      background:
+        radial-gradient(ellipse at 50% 42%, rgba(92, 65, 54, .32), transparent 56%),
+        linear-gradient(160deg, #0a0c13 0%, #0e0d13 55%, #080a10 100%);
+    }
+    .eyebrow {
+      margin-bottom: 20px;
+      color: var(--gold);
+      font-size: clamp(10px, 1.1vw, 14px);
+      font-weight: 600;
+      letter-spacing: .42em;
+      text-indent: .42em;
+    }
+    h1 {
+      margin: 0;
+      color: #f3ebdb;
+      font-family: "Songti SC", "STSong", "Noto Serif CJK SC", serif;
+      font-size: clamp(54px, 7.4vw, 112px);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: .08em;
+      text-indent: .08em;
+      text-shadow: 0 6px 30px rgba(0, 0, 0, .5);
+    }
+    .rule {
+      width: 92px;
+      height: 2px;
+      margin: 22px 0 18px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .tagline {
+      margin: 0;
+      color: #d8cfbf;
+      font-size: clamp(14px, 1.5vw, 21px);
+      line-height: 1.8;
+      letter-spacing: .02em;
+    }
+    .feature {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: clamp(11px, 1.05vw, 14px);
+      letter-spacing: .12em;
+    }
+    .progress-wrap {
+      width: min(420px, 62vw);
+      margin-top: 42px;
+    }
+    .progress-track {
+      height: 4px;
+      border-radius: 4px;
+      overflow: hidden;
+      background: rgba(255, 255, 255, .08);
+    }
+    #progress-fill {
+      width: 0%;
+      height: 100%;
+      border-radius: 4px;
+      background: linear-gradient(90deg, #a97431, #f0c87c);
+      box-shadow: 0 0 16px rgba(232, 189, 114, .45);
+      transition: width .18s ease-out;
+    }
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 12px;
+      letter-spacing: .1em;
+    }
+    #progress-percent { color: var(--gold); font-variant-numeric: tabular-nums; }
+    #loading.error .progress-wrap { display: none; }
+    #error-text {
+      display: none;
+      max-width: 580px;
+      margin-top: 26px;
+      color: #ffb7a5;
+      font-size: 14px;
+      line-height: 1.7;
+      word-break: break-word;
+    }
+    #loading.error #error-text { display: block; }
+    #warning {
+      position: absolute;
+      top: 12px;
+      left: 50%;
+      z-index: 20;
+      width: min(720px, 86%);
+      transform: translateX(-50%);
+      pointer-events: none;
+      color: #1c1508;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    #warning:empty { display: none; }
+    #warning div {
+      margin-bottom: 8px;
+      padding: 8px 12px;
+      border-radius: 6px;
+      background: #f0c87c;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, .3);
+      pointer-events: auto;
+    }
+    #warning div.error { background: #b84334; color: #fff4ee; }
+    .hint {
+      position: absolute;
+      right: 18px;
+      bottom: 14px;
+      z-index: 4;
+      color: rgba(240, 232, 216, .42);
+      font-size: 11px;
+      letter-spacing: .06em;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="stage">
+    <div id="frame">
+      <canvas id="unity-canvas" tabindex="-1"></canvas>
+      <div id="loading" role="status" aria-live="polite">
+        <div class="eyebrow">EMBERWATCH · 3D TOWER DEFENSE</div>
+        <h1>灰烬边关</h1>
+        <div class="rule"></div>
+        <p class="tagline">一座边关，五波来敌。<br>让星火法师与森语游侠守住最后的传送门。</p>
+        <div class="feature">五波部落进攻 · 两种防御塔 · 六座塔台</div>
+        <div class="progress-wrap">
+          <div class="progress-track"><div id="progress-fill"></div></div>
+          <div class="progress-meta">
+            <span id="progress-label">正在唤醒边关</span>
+            <span id="progress-percent">0%</span>
+          </div>
+        </div>
+        <div id="error-text"></div>
+      </div>
+      <div id="warning"></div>
+      <div class="hint">双击画面进入全屏</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var loading = document.getElementById("loading");
+      var progressFill = document.getElementById("progress-fill");
+      var progressPercent = document.getElementById("progress-percent");
+      var progressLabel = document.getElementById("progress-label");
+      var warning = document.getElementById("warning");
+      var canvas = document.getElementById("unity-canvas");
+      var unityInstance = null;
+
+      function showBanner(message, type) {
+        var item = document.createElement("div");
+        if (type === "error") {
+          item.className = "error";
+        }
+        item.textContent = String(message).replace(/<[^>]*>/g, "");
+        warning.appendChild(item);
+        if (type !== "error") {
+          window.setTimeout(function () {
+            if (item.parentNode) item.parentNode.removeChild(item);
+          }, 5000);
+        }
+      }
+
+      function fail(message) {
+        loading.classList.add("error");
+        progressLabel.textContent = "加载失败";
+        document.getElementById("error-text").textContent = message;
+        showBanner(message, "error");
+      }
+
+      var config = {
+        dataUrl: "Build/WebGL.data",
+        frameworkUrl: "Build/WebGL.framework.js",
+        codeUrl: "Build/WebGL.wasm",
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: "Emberwatch Workshop",
+        productName: "Emberwatch TD",
+        productVersion: "1.0.0",
+        showBanner: showBanner
+      };
+
+      var script = document.createElement("script");
+      script.src = "Build/WebGL.loader.js";
+      script.onload = function () {
+        if (typeof createUnityInstance !== "function") {
+          fail("没有找到 Unity WebGL 加载器，请确认 Build 文件夹完整。");
+          return;
+        }
+        createUnityInstance(canvas, config, function (progress) {
+          var percent = Math.max(0, Math.min(100, Math.round(progress * 100)));
+          progressFill.style.width = percent + "%";
+          progressPercent.textContent = percent + "%";
+          if (percent > 60) progressLabel.textContent = "正在铺开战场";
+          if (percent > 88) progressLabel.textContent = "即将抵达边关";
+        }).then(function (instance) {
+          unityInstance = instance;
+          progressFill.style.width = "100%";
+          progressPercent.textContent = "100%";
+          loading.style.transition = "opacity .45s ease";
+          loading.style.opacity = "0";
+          window.setTimeout(function () { loading.style.display = "none"; }, 500);
+          canvas.addEventListener("dblclick", function () {
+            if (unityInstance && unityInstance.SetFullscreen) unityInstance.SetFullscreen(1);
+          });
+        }).catch(function (error) {
+          fail("WebGL 启动失败：" + (error && error.message ? error.message : error));
+          if (window.console && console.error) console.error(error);
+        });
+      };
+      script.onerror = function () {
+        fail("加载 Build/WebGL.loader.js 失败，请通过本地 HTTP 服务器打开此页面。");
+      };
+      document.body.appendChild(script);
+    })();
+  </script>
+</body>
+</html>

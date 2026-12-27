@@ -1,0 +1,18 @@
+Library/
+Temp/
+Logs/
+obj/
+UserSettings/
+*.csproj
+*.sln
+.DS_Store
+
+# Local build outputs and release archives are rebuilt locally and are not
+# committed (macOS .app / WebGL data would exceed a convenient source repo size).
+Builds/
+*.zip
+
+# Large raw Meshy source archive and the original 2.07M-triangle portal FBX.
+# The runtime-ready, optimized assets are under Assets/; raw sources are kept
+# in the local source release archive.
+ArtSource/

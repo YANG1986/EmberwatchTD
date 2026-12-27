@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="7" result="Passed" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-27 05:57:45Z" end-time="2026-12-27 05:58:35Z" duration="50.0646061">
+  <test-suite type="TestSuite" id="1000" name="Emberwatch TD" fullname="Emberwatch TD" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-27 05:57:45Z" end-time="2026-12-27 05:58:35Z" duration="50.064606" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1011" name="Emberwatch.Tests.PlayMode.dll" fullname="/opt/neo-ailab/EmberwatchTD/Library/ScriptAssemblies/Emberwatch.Tests.PlayMode.dll" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-27 05:57:45Z" end-time="2026-12-27 05:58:35Z" duration="50.060358" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="16360" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1012" name="Emberwatch" fullname="Emberwatch" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-27 05:57:45Z" end-time="2026-12-27 05:58:35Z" duration="50.046086" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1013" name="Tests" fullname="Emberwatch.Tests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-27 05:57:45Z" end-time="2026-12-27 05:58:35Z" duration="50.029116" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="CharacterPresentationPlayModeTests" fullname="Emberwatch.Tests.CharacterPresentationPlayModeTests" classname="Emberwatch.Tests.CharacterPresentationPlayModeTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-27 05:57:45Z" end-time="2026-12-27 05:57:48Z" duration="3.192516" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1004" name="AttackHitAndDeathClips_PlayAndMoveTheSkeleton" fullname="Emberwatch.Tests.CharacterPresentationPlayModeTests.AttackHitAndDeathClips_PlayAndMoveTheSkeleton" methodname="AttackHitAndDeathClips_PlayAndMoveTheSkeleton" classname="Emberwatch.Tests.CharacterPresentationPlayModeTests" runstate="Runnable" seed="164667536" result="Passed" start-time="2026-12-27 05:57:45Z" end-time="2026-12-27 05:57:47Z" duration="2.265925" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[[AnimProof] action mage type=0 length=2.27 skeletonDelta=0.135
+[AnimProof] action ranger type=0 length=5.00 skeletonDelta=0.087
+[AnimProof] action grunt type=1 length=1.63 skeletonDelta=0.154
+[AnimProof] action grunt type=2 length=2.20 skeletonDelta=0.035
+[AnimProof] action wolf type=2 length=1.27 skeletonDelta=0.606
+[AnimProof] action ogre type=1 length=1.63 skeletonDelta=0.229
+[AnimProof] action ogre type=2 length=2.20 skeletonDelta=0.037
+]]></output>
+            </test-case>
+            <test-case id="1003" name="FrontViewProof_AnimatedCharactersStayIntactAndFaceTheCamera" fullname="Emberwatch.Tests.CharacterPresentationPlayModeTests.FrontViewProof_AnimatedCharactersStayIntactAndFaceTheCamera" methodname="FrontViewProof_AnimatedCharactersStayIntactAndFaceTheCamera" classname="Emberwatch.Tests.CharacterPresentationPlayModeTests" runstate="Runnable" seed="202375426" result="Passed" start-time="2026-12-27 05:57:47Z" end-time="2026-12-27 05:57:48Z" duration="0.740096" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[[AnimProof] front-view mage bounds center=(-6.57, 25.85, -0.29) size=(1.82, 2.08, 1.88) activeClip=idle
+[AnimProof] front-view ranger bounds center=(-3.48, 25.91, -0.10) size=(2.59, 2.20, 2.54) activeClip=idle
+[AnimProof] front-view grunt bounds center=(-0.02, 25.79, 0.03) size=(2.16, 2.19, 1.64) activeClip=move
+[AnimProof] front-view wolf bounds center=(3.29, 25.67, -0.07) size=(0.74, 1.37, 2.30) activeClip=move
+[AnimProof] front-view ogre bounds center=(6.56, 26.45, 0.28) size=(3.57, 3.60, 3.67) activeClip=move
+[AnimProof] saved /opt/neo-ailab/EmberwatchTD/TestArtifacts/character-facing-front-proof.png
+]]></output>
+            </test-case>
+            <test-case id="1002" name="RequiredAnimationClips_LoadForAllFiveCharacters" fullname="Emberwatch.Tests.CharacterPresentationPlayModeTests.RequiredAnimationClips_LoadForAllFiveCharacters" methodname="RequiredAnimationClips_LoadForAllFiveCharacters" classname="Emberwatch.Tests.CharacterPresentationPlayModeTests" runstate="Runnable" seed="119023366" result="Passed" start-time="2026-12-27 05:57:48Z" end-time="2026-12-27 05:57:48Z" duration="0.166650" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[[AnimProof] mage clips: idle=True attack=True move=False hit=False death=False moveClip= lengths=4.00/2.27/0.00/0.00/0.00
+[AnimProof] ranger clips: idle=True attack=True move=False hit=False death=False moveClip= lengths=4.00/5.00/0.00/0.00/0.00
+[AnimProof] grunt clips: idle=False attack=False move=True hit=True death=True moveClip=Slow_Orc_Walk_inplace lengths=0.00/0.00/5.50/1.63/2.20
+[AnimProof] wolf clips: idle=False attack=False move=True hit=False death=True moveClip=Running lengths=0.00/0.00/0.37/0.00/1.27
+[AnimProof] ogre clips: idle=False attack=False move=True hit=True death=True moveClip=Slow_Orc_Walk_inplace lengths=0.00/0.00/5.50/1.63/2.20
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1005" name="FullGameFlowPlayModeTests" fullname="Emberwatch.Tests.FullGameFlowPlayModeTests" classname="Emberwatch.Tests.FullGameFlowPlayModeTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-27 05:57:48Z" end-time="2026-12-27 05:58:10Z" duration="22.246738" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1006" name="AllFiveMeshyCharacters_LoadAtAuthoredMetreHeight" fullname="Emberwatch.Tests.FullGameFlowPlayModeTests.AllFiveMeshyCharacters_LoadAtAuthoredMetreHeight" methodname="AllFiveMeshyCharacters_LoadAtAuthoredMetreHeight" classname="Emberwatch.Tests.FullGameFlowPlayModeTests" runstate="Runnable" seed="164370215" result="Passed" start-time="2026-12-27 05:57:48Z" end-time="2026-12-27 05:57:48Z" duration="0.266575" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+            <test-case id="1008" name="DefeatPath_LeakLowersLivesThenRestartResetsTheRun" fullname="Emberwatch.Tests.FullGameFlowPlayModeTests.DefeatPath_LeakLowersLivesThenRestartResetsTheRun" methodname="DefeatPath_LeakLowersLivesThenRestartResetsTheRun" classname="Emberwatch.Tests.FullGameFlowPlayModeTests" runstate="Runnable" seed="1094006719" result="Passed" start-time="2026-12-27 05:57:48Z" end-time="2026-12-27 05:57:51Z" duration="2.932209" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+            <test-case id="1007" name="VictoryPath_BuildsUpgradesPausesAndClearsAllFiveWaves" fullname="Emberwatch.Tests.FullGameFlowPlayModeTests.VictoryPath_BuildsUpgradesPausesAndClearsAllFiveWaves" methodname="VictoryPath_BuildsUpgradesPausesAndClearsAllFiveWaves" classname="Emberwatch.Tests.FullGameFlowPlayModeTests" runstate="Runnable" seed="1152524681" result="Passed" start-time="2026-12-27 05:57:51Z" end-time="2026-12-27 05:58:10Z" duration="19.031949" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1009" name="NormalEconomyPlayModeTests" fullname="Emberwatch.Tests.NormalEconomyPlayModeTests" classname="Emberwatch.Tests.NormalEconomyPlayModeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-27 05:58:10Z" end-time="2026-12-27 05:58:35Z" duration="24.572439" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1010" name="StartingGold_WithEarnedIncomeOnly_ClearsAllFiveWaves" fullname="Emberwatch.Tests.NormalEconomyPlayModeTests.StartingGold_WithEarnedIncomeOnly_ClearsAllFiveWaves" methodname="StartingGold_WithEarnedIncomeOnly_ClearsAllFiveWaves" classname="Emberwatch.Tests.NormalEconomyPlayModeTests" runstate="Runnable" seed="965219677" result="Passed" start-time="2026-12-27 05:58:10Z" end-time="2026-12-27 05:58:35Z" duration="24.555764" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[[Emberwatch] Earned-income run cleared 5 waves: lives=19, spent=550, remainingGold=166, purchases=13/18
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

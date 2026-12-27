@@ -1,0 +1,16 @@
+source vertices=1134092 triangles=2075428 worldBoundsMin=(-0.95, -0.95, -0.59) max=(0.95, 0.95, 0.59) size=(1.90, 1.90, 1.18)
+grid=16 vertices=4220 triangles=2773
+grid=24 vertices=6285 triangles=5218
+grid=32 vertices=9053 triangles=8925
+grid=40 vertices=12093 triangles=13276
+grid=48 vertices=15665 triangles=18829
+grid=56 vertices=19504 triangles=24839
+grid=64 vertices=23827 triangles=31813
+grid=80 vertices=33391 triangles=47295
+grid=96 vertices=44915 triangles=67168
+grid=128 vertices=72585 triangles=115834
+grid=160 vertices=105895 triangles=175536
+grid=192 vertices=145937 triangles=249633
+grid=224 vertices=189762 triangles=330802
+grid=256 vertices=237705 triangles=420616
+CHOSEN grid=128 vertices=72585 triangles=115834 ratio=0.056 prefab=True output=Assets/Resources/Props/TuffAshPortal/model.prefab

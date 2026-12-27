@@ -1,0 +1,3 @@
+meshes=1 vertices=1134092 triangles=2075428 boundsCenter=(0.00, 0.00, 0.00) boundsSize=(1.90, 1.90, 1.18)
+renderer=MeshRenderer name=model materials=1
+node=model scale=(100.00, 100.00, 100.00) rot=(270.00, 0.00, 0.00)

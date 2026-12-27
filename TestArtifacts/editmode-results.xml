@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="12" result="Passed" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.0424207">
+  <test-suite type="TestSuite" id="1018" name="Emberwatch TD" fullname="Emberwatch TD" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.042421" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1032" name="Emberwatch.Tests.EditMode.dll" fullname="/opt/neo-ailab/EmberwatchTD/Library/ScriptAssemblies/Emberwatch.Tests.EditMode.dll" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.034099" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="16124" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1033" name="Emberwatch" fullname="Emberwatch" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.033723" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1034" name="Tests" fullname="Emberwatch.Tests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.030129" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1019" name="BalanceAndRulesTests" fullname="Emberwatch.Tests.BalanceAndRulesTests" classname="Emberwatch.Tests.BalanceAndRulesTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.025543" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1029" name="ArenaLayout_PadsStayInsideBoardAndClearOfRoad" fullname="Emberwatch.Tests.BalanceAndRulesTests.ArenaLayout_PadsStayInsideBoardAndClearOfRoad" methodname="ArenaLayout_PadsStayInsideBoardAndClearOfRoad" classname="Emberwatch.Tests.BalanceAndRulesTests" runstate="Runnable" seed="633859573" result="Passed" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.008787" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1031" name="CharacterCatalog_CoversFiveDistinctMeshyCharacters" fullname="Emberwatch.Tests.BalanceAndRulesTests.CharacterCatalog_CoversFiveDistinctMeshyCharacters" methodname="CharacterCatalog_CoversFiveDistinctMeshyCharacters" classname="Emberwatch.Tests.BalanceAndRulesTests" runstate="Runnable" seed="1545426705" result="Passed" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.004058" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1024" name="EnemyStats_MatchDesign_AndBossIsDistinct" fullname="Emberwatch.Tests.BalanceAndRulesTests.EnemyStats_MatchDesign_AndBossIsDistinct" methodname="EnemyStats_MatchDesign_AndBossIsDistinct" classname="Emberwatch.Tests.BalanceAndRulesTests" runstate="Runnable" seed="1657008283" result="Passed" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.000793" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1021" name="FiveWaves_HaveDesignedComposition" fullname="Emberwatch.Tests.BalanceAndRulesTests.FiveWaves_HaveDesignedComposition" methodname="FiveWaves_HaveDesignedComposition" classname="Emberwatch.Tests.BalanceAndRulesTests" runstate="Runnable" seed="261670610" result="Passed" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.001087" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1030" name="PathRoute_SamplesStartEndAndContinuousDirection" fullname="Emberwatch.Tests.BalanceAndRulesTests.PathRoute_SamplesStartEndAndContinuousDirection" methodname="PathRoute_SamplesStartEndAndContinuousDirection" classname="Emberwatch.Tests.BalanceAndRulesTests" runstate="Runnable" seed="1502794404" result="Passed" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.001042" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1028" name="ProgressTie_BreakerIsStable" fullname="Emberwatch.Tests.BalanceAndRulesTests.ProgressTie_BreakerIsStable" methodname="ProgressTie_BreakerIsStable" classname="Emberwatch.Tests.BalanceAndRulesTests" runstate="Runnable" seed="187704147" result="Passed" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.000196" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1020" name="StartingResources_MatchDesign" fullname="Emberwatch.Tests.BalanceAndRulesTests.StartingResources_MatchDesign" methodname="StartingResources_MatchDesign" classname="Emberwatch.Tests.BalanceAndRulesTests" runstate="Runnable" seed="2004391900" result="Passed" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.000374" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1027" name="Targeting_PicksFurthestProgress_ThenLowestId_AndRespectsRange" fullname="Emberwatch.Tests.BalanceAndRulesTests.Targeting_PicksFurthestProgress_ThenLowestId_AndRespectsRange" methodname="Targeting_PicksFurthestProgress_ThenLowestId_AndRespectsRange" classname="Emberwatch.Tests.BalanceAndRulesTests" runstate="Runnable" seed="378119483" result="Passed" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.000577" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1022" name="TowerCosts_AndUpgradeCosts_MatchDesign" fullname="Emberwatch.Tests.BalanceAndRulesTests.TowerCosts_AndUpgradeCosts_MatchDesign" methodname="TowerCosts_AndUpgradeCosts_MatchDesign" classname="Emberwatch.Tests.BalanceAndRulesTests" runstate="Runnable" seed="1316209620" result="Passed" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.000172" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1023" name="UpgradeStats_AreCumulative_AndDoNotChangeInterval" fullname="Emberwatch.Tests.BalanceAndRulesTests.UpgradeStats_AreCumulative_AndDoNotChangeInterval" methodname="UpgradeStats_AreCumulative_AndDoNotChangeInterval" classname="Emberwatch.Tests.BalanceAndRulesTests" runstate="Runnable" seed="835614161" result="Passed" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.000300" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1026" name="Victory_NeedsAllFiveWavesClearedAndPositiveLives" fullname="Emberwatch.Tests.BalanceAndRulesTests.Victory_NeedsAllFiveWavesClearedAndPositiveLives" methodname="Victory_NeedsAllFiveWavesClearedAndPositiveLives" classname="Emberwatch.Tests.BalanceAndRulesTests" runstate="Runnable" seed="2123863737" result="Passed" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.000096" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1025" name="WaveRewardsAndLives_FollowRules" fullname="Emberwatch.Tests.BalanceAndRulesTests.WaveRewardsAndLives_FollowRules" methodname="WaveRewardsAndLives_FollowRules" classname="Emberwatch.Tests.BalanceAndRulesTests" runstate="Runnable" seed="82214585" result="Passed" start-time="2026-12-27 05:57:28Z" end-time="2026-12-27 05:57:28Z" duration="0.000283" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

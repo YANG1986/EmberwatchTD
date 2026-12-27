@@ -1,0 +1,9 @@
+<linker>
+  <!-- CreatePrimitive adds BoxCollider/CapsuleCollider natively. Without this,
+       IL2CPP strips the managed collider classes from the WebGL player and
+       runtime-created colliders fail with "class 'BoxCollider' doesn't exist". -->
+  <assembly fullname="UnityEngine.PhysicsModule" preserve="all" />
+  <!-- Rigged character FBXs and CharacterAnimation use legacy Animation /
+       AnimationState / AnimationClip at runtime in the WebGL player. -->
+  <assembly fullname="UnityEngine.AnimationModule" preserve="all" />
+</linker>
